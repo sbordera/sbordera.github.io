@@ -1,0 +1,5 @@
+# Moteurs de recherche et robots des assistants IA : tout est public.
+User-agent: *
+Allow: /
+
+Sitemap: https://sbordera.github.io/sitemap.xml

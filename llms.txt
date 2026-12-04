@@ -1,0 +1,28 @@
+# Dakota Jump
+
+> Dakota Jump is a free one-touch arcade game for iPhone, iPad, Mac and Apple TV: a road trip through South Dakota where you tap to jump and hold to glide over canyons, bison herds and freight trains. Optional in-app purchases; everything can also be earned by playing.
+
+- App Store: https://apps.apple.com/app/id6836865240
+- Current version: 1.3
+- Languages: English, French, German, Spanish, Italian, Brazilian Portuguese, Japanese, Korean, Traditional Chinese, Turkish
+
+## Gameplay
+- One touch: short tap for a small jump, long press for a big jump, hold in the air to glide with the booster, tap again in the air for a nitro kick.
+- Pick a challenge before each run (Free Ride, Gold Rush, Moon Gravity, Pitch Black, Old School, Fuel, Gold Tiers, Magnet, D-A-K-O-T-A), or play Training mode.
+- Landscapes: the Badlands and their dinosaur park, the Great Prairie and the Corn Palace, Sioux Falls, the Black Hills and Mount Rushmore, Deadwood, snow, storms, Sioux Falls by night, the starry night, and under the road the Homestake gold mine.
+- Ramps, freight train roofs, timed straightaways with turbo, oncoming traffic to jump over.
+- 87 vehicles, each with 5 paints and its own engine sound; 5 boosters.
+- Missions, daily reward, car trunk chests, a weekly challenge, Game Center leaderboards and achievements, iCloud save.
+- KRJX 98.7: an in-game radio with fifteen original songs and a DJ.
+
+## New in 1.3
+- 3 new vehicles, including the American Big Rig in the new Mythic category.
+- A distinct engine sound for every vehicle.
+- Oncoming traffic to jump over.
+- A credit life to continue a run, a tutorial and a redesigned home screen.
+- Game Center leaderboards for every challenge.
+
+## Pages
+- [Home](https://sbordera.github.io/): presentation and screenshots (French and English)
+- [Support](https://sbordera.github.io/support.html): help and contact
+- [Privacy](https://sbordera.github.io/privacy.html): privacy policy
