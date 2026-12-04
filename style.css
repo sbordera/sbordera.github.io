@@ -56,3 +56,8 @@ footer a { color: var(--muted); }
 [data-lang] { display: none; }
 html[lang="fr"] [data-lang="fr"], html[lang="en"] [data-lang="en"] { display: block; }
 html[lang="fr"] span[data-lang="fr"], html[lang="en"] span[data-lang="en"] { display: inline; }
+html[lang="fr"] .shots[data-lang="fr"], html[lang="en"] .shots[data-lang="en"] { display: grid; }
+.links a.store { font-size: 18px; padding: 12px 22px; background: var(--ink); color: var(--sand); }
+.note { margin: -12px 0 0; font-size: 15px; color: var(--muted); }
+.card.new { border-color: var(--rust); border-width: 2px; }
+@media (min-width: 640px) { html[lang] .shots[data-lang] { grid-template-columns: 1fr 1fr; } }
